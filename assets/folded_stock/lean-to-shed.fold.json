@@ -1,0 +1,35 @@
+{
+  "name": "Lean-to shed",
+  "profile": [
+    [
+      -0.24,
+      0
+    ],
+    [
+      0.24,
+      0
+    ],
+    [
+      0.24,
+      0.32
+    ],
+    [
+      -0.24,
+      0.56
+    ]
+  ],
+  "length": 0.57,
+  "colors": [
+    "#9b886d",
+    "#8e947c",
+    "#9c6251",
+    "#a5ad8f"
+  ],
+  "print": "clad",
+  "motifs": [
+    "wood",
+    "window",
+    "tile",
+    "clad"
+  ]
+}

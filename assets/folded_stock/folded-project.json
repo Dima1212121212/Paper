@@ -1,0 +1,70 @@
+{
+  "geometryQA": {
+    "samplesPerFrame": 2
+  },
+  "settings": {
+    "version": 1,
+    "asset": "spruce-v6",
+    "thickness": 0.02,
+    "assembleSpeed": 5,
+    "disassembleSpeed": 5,
+    "swaySpeed": 1.5,
+    "swayLength": 2,
+    "swayAmount": 4,
+    "brightness": 2.2,
+    "light": [
+      -3,
+      6,
+      3
+    ],
+    "azimuth": -30.84005928039615,
+    "elevation": 35.79998016357422,
+    "zoom": 1.04,
+    "targetX": 0,
+    "targetY": 0.32,
+    "targetZ": 0,
+    "steps": [
+      {
+        "action": "assemble",
+        "move": "push",
+        "seconds": 7.5,
+        "amount": 48,
+        "x": 0,
+        "z": 0
+      },
+      {
+        "action": "hold",
+        "move": "orbit",
+        "seconds": 1.35,
+        "amount": 42,
+        "x": 0,
+        "z": 0
+      },
+      {
+        "action": "disassemble",
+        "move": "push",
+        "seconds": 7.5,
+        "amount": -32.4324324,
+        "x": 0,
+        "z": 0
+      }
+    ]
+  },
+  "assets": [
+    "gable-cottage",
+    "ice-brick",
+    "lean-to-shed",
+    "ledger",
+    "market-stall",
+    "postbox",
+    "rain-gutter",
+    "reed-clump",
+    "ridge-tent",
+    "sandstone-block",
+    "shipping-crate",
+    "spruce",
+    "straw-bale",
+    "timber-beam",
+    "trail-sign"
+  ]
+}

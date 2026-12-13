@@ -1,0 +1,39 @@
+{
+  "name": "Market stall",
+  "profile": [
+    [
+      -0.215,
+      0
+    ],
+    [
+      0.215,
+      0
+    ],
+    [
+      0.215,
+      0.58
+    ],
+    [
+      -0.215,
+      0.58
+    ]
+  ],
+  "length": 0.68,
+  "colors": [
+    "#bc995f",
+    "#9e8460",
+    "#bd725a"
+  ],
+  "print": "wood",
+  "motifs": [
+    "wood",
+    "wood",
+    "market",
+    "wood"
+  ],
+  "open": true,
+  "omit": [
+    1
+  ],
+  "split": 0
+}

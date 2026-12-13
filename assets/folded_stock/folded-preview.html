@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Folded Paper Library</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f2eee5;color:#383a31;font:16px system-ui}
+main{max-width:1450px;margin:auto;padding:28px clamp(16px,4vw,60px)}
+header{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+h1{font:normal clamp(30px,5vw,58px) Georgia;margin:0 0 22px}
+a{color:#425b4e}.layout{display:grid;grid-template-columns:215px minmax(0,1fr);gap:22px}
+nav{display:grid;align-content:start;gap:4px}button{font:inherit;cursor:pointer;color:inherit;background:#e8e2d4;border:1px solid #d6cebc;border-radius:4px;padding:7px 10px}
+nav button{text-align:left}nav button[aria-current=true]{background:#425b4e;color:#fff}
+canvas{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:4px;background:#e8e5de}
+.controls{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:12px 0}
+input{flex:1;min-width:100px;accent-color:#425b4e}output{font-variant-numeric:tabular-nums}
+@media(max-width:730px){.layout{display:flex;flex-direction:column-reverse}nav{grid-template-columns:repeat(2,1fr)}}
+</style>
+<main>
+<header><h1>Folded Paper Library</h1><a href="/">Papercraft Studio</a></header>
+<div class="layout">
+<nav id="list" aria-label="Models"></nav>
+<section aria-label="Animation preview">
+<canvas id="view"></canvas>
+<div class="controls">
+<button id="play">Play all</button>
+<button id="assemble">Assemble</button>
+<button id="disassemble">Disassemble</button>
+<input id="seek" type="range" min="0" step=".001" aria-label="Preview time">
+<output id="time"></output>
+</div>
+<p id="status" role="status"></p>
+</section>
+</div>
+</main>
+<script type="module" src="/folded-preview.mjs"></script>
+</html>

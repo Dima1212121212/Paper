@@ -1,0 +1,43 @@
+{
+  "name": "Gable cottage",
+  "profile": [
+    [
+      -0.29,
+      0
+    ],
+    [
+      0.29,
+      0
+    ],
+    [
+      0.29,
+      0.4
+    ],
+    [
+      0,
+      0.66
+    ],
+    [
+      -0.29,
+      0.4
+    ]
+  ],
+  "length": 0.69,
+  "colors": [
+    "#b2a380",
+    "#c49269",
+    "#a76851",
+    "#986658",
+    "#c79e77"
+  ],
+  "print": "window",
+  "motifs": [
+    "wood",
+    "window",
+    "tile",
+    "tile",
+    "window"
+  ],
+  "endPrint": "window",
+  "split": 2
+}

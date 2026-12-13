@@ -1,0 +1,36 @@
+{
+  "name": "Ledger book",
+  "profile": [
+    [
+      -0.23,
+      0
+    ],
+    [
+      0.23,
+      0
+    ],
+    [
+      0.23,
+      0.13
+    ],
+    [
+      -0.23,
+      0.13
+    ]
+  ],
+  "length": 0.64,
+  "colors": [
+    "#745f51",
+    "#d7c49c",
+    "#64726b",
+    "#bfae8a"
+  ],
+  "print": "pages",
+  "motifs": [
+    "cover",
+    "pages",
+    "cover",
+    "cover"
+  ],
+  "endPrint": "pages"
+}

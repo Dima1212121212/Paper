@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ru" data-scene-theme="dark">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Papercraft Studio · Редактор сцен</title>
+<script>try{if(localStorage.getItem("papercraft-scene-theme")==="light")document.documentElement.dataset.sceneTheme="light";}catch{}</script>
+<link rel="stylesheet" href="/studio.css"><link rel="stylesheet" href="/multi-scene.css?v=light1">
+</head>
+<body class="scene-app">
+<header><div><p class="eyebrow">PAPERCRAFT STUDIO</p><h1>Редактор сцен</h1></div>
+<nav aria-label="Разделы студии"><a href="/">Один ассет</a><a href="/folded-preview.html">Библиотека</a></nav>
+<div class="toolbar"><label class="theme-toggle"><input id="sceneTheme" type="checkbox" role="switch" checked>Тёмная тема</label><button id="openScene">Открыть JSON</button><button id="saveScene">Сохранить JSON</button><button id="exportScene" class="primary">Экспорт MP4</button><input id="sceneFile" type="file" accept=".json,application/json" hidden></div></header>
+<main>
+  <section class="viewer" aria-label="Предпросмотр сцены">
+    <div class="scene-viewport"><canvas id="sceneStage" aria-label="Сцена: выделяйте и перемещайте объекты"></canvas><span id="overlay" aria-live="polite"></span><span id="lightViewNote" hidden>Вид от источника света</span></div>
+    <div class="transport"><button id="scenePlay">▶ Воспроизвести</button><input id="sceneSeek" type="range" min="0" max="6" step=".001" value="0" aria-label="Время сцены"><output id="sceneTime"></output></div>
+    <div class="viewport-tools"><div class="toolbar"><button id="editObjects" aria-pressed="true">Объекты</button><button id="editCamera" aria-pressed="false">Камера</button><button id="sceneQA">Проверить сцену</button><button id="editLight" type="button" aria-pressed="false">Источник света</button></div><p class="hint" id="sceneHint"></p></div>
+    <p id="sceneStatus" role="status">Загрузка библиотеки…</p>
+  </section>
+  <aside aria-label="Объекты и параметры">
+    <h2>Объекты <small id="count"></small></h2>
+    <div class="asset-controls"><select id="sceneAsset" aria-label="Ассет для добавления"></select><button id="addObject" class="primary">Добавить</button></div>
+    <div class="toolbar quick"><button id="refreshSceneAssets">Обновить список</button><button id="newScene">Новая сцена</button></div>
+    <div id="objectList"></div>
+    <div id="objectEditor"></div>
+    <details><summary>Камера и свет</summary><div id="sceneCamera" class="fields"></div></details>
+  </aside>
+  <section class="timeline-panel" aria-label="Таймлайн объектов">
+    <div class="timeline-heading"><div><h2>Таймлайн объектов</h2><p class="hint">Нажми ромб, чтобы выбрать ключ. Промежуточные состояния рассчитываются автоматически.</p></div>
+    <label class="time-length">Длительность, с <input id="sceneDuration" type="number" min=".25" max="120" step=".25"></label></div>
+    <div id="sceneTracks"></div>
+  </section>
+</main>
+<script type="module" src="/multi-scene.mjs?v=light1"></script>
+</body></html>

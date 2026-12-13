@@ -1,0 +1,13 @@
+{
+  "id": "roman_aqueduct_arcade",
+  "category": "architecture",
+  "source": "aqueduct.mjs",
+  "orientation": "x along the channel, y vertical",
+  "parameters": ["left", "span", "radius", "spring", "top", "z", "depth", "steps"],
+  "dimensions": "3 spans wide, top high, depth deep",
+  "collision": "disjoint axis-aligned masonry slices",
+  "support": "piers and end strips on terrain",
+  "animation": "static",
+  "permittedContacts": ["terrain at pier foot", "conduit on crest"],
+  "priority": "essential"
+}

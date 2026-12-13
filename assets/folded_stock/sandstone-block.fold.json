@@ -1,0 +1,29 @@
+{
+  "name": "Sandstone block",
+  "profile": [
+    [
+      -0.24,
+      0
+    ],
+    [
+      0.24,
+      0
+    ],
+    [
+      0.27,
+      0.26
+    ],
+    [
+      -0.27,
+      0.3
+    ]
+  ],
+  "length": 0.62,
+  "colors": [
+    "#aa8c72",
+    "#c4a783",
+    "#cdb18f",
+    "#bd9a7a"
+  ],
+  "print": "masonry"
+}
